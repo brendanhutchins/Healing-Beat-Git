@@ -1,0 +1,641 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1223223985, guid: aa81bbec85a3f423193272a7c6154986, type: 3}
+  m_Name: OnBeat_Chris
+  m_EditorClassIdentifier: 
+  mEventID: OnBeat_Chris
+  mEventList:
+  - mStartSample: 41189
+    mEndSample: 41189
+  - mStartSample: 60089
+    mEndSample: 60089
+  - mStartSample: 78989
+    mEndSample: 78989
+  - mStartSample: 97889
+    mEndSample: 97889
+  - mStartSample: 116789
+    mEndSample: 116789
+  - mStartSample: 135689
+    mEndSample: 135689
+  - mStartSample: 154589
+    mEndSample: 154589
+  - mStartSample: 173489
+    mEndSample: 173489
+  - mStartSample: 192389
+    mEndSample: 192389
+  - mStartSample: 211289
+    mEndSample: 211289
+  - mStartSample: 230189
+    mEndSample: 230189
+  - mStartSample: 249089
+    mEndSample: 249089
+  - mStartSample: 267989
+    mEndSample: 267989
+  - mStartSample: 286889
+    mEndSample: 286889
+  - mStartSample: 305789
+    mEndSample: 305789
+  - mStartSample: 324689
+    mEndSample: 324689
+  - mStartSample: 343589
+    mEndSample: 343589
+  - mStartSample: 362489
+    mEndSample: 362489
+  - mStartSample: 381389
+    mEndSample: 381389
+  - mStartSample: 400289
+    mEndSample: 400289
+  - mStartSample: 419189
+    mEndSample: 419189
+  - mStartSample: 438089
+    mEndSample: 438089
+  - mStartSample: 456989
+    mEndSample: 456989
+  - mStartSample: 475889
+    mEndSample: 475889
+  - mStartSample: 494789
+    mEndSample: 494789
+  - mStartSample: 513689
+    mEndSample: 513689
+  - mStartSample: 532589
+    mEndSample: 532589
+  - mStartSample: 551489
+    mEndSample: 551489
+  - mStartSample: 570389
+    mEndSample: 570389
+  - mStartSample: 589289
+    mEndSample: 589289
+  - mStartSample: 608189
+    mEndSample: 608189
+  - mStartSample: 627089
+    mEndSample: 627089
+  - mStartSample: 645989
+    mEndSample: 645989
+  - mStartSample: 664889
+    mEndSample: 664889
+  - mStartSample: 683789
+    mEndSample: 683789
+  - mStartSample: 702689
+    mEndSample: 702689
+  - mStartSample: 721589
+    mEndSample: 721589
+  - mStartSample: 740489
+    mEndSample: 740489
+  - mStartSample: 759389
+    mEndSample: 759389
+  - mStartSample: 778289
+    mEndSample: 778289
+  - mStartSample: 797189
+    mEndSample: 797189
+  - mStartSample: 816089
+    mEndSample: 816089
+  - mStartSample: 834989
+    mEndSample: 834989
+  - mStartSample: 853889
+    mEndSample: 853889
+  - mStartSample: 872789
+    mEndSample: 872789
+  - mStartSample: 891689
+    mEndSample: 891689
+  - mStartSample: 910589
+    mEndSample: 910589
+  - mStartSample: 929489
+    mEndSample: 929489
+  - mStartSample: 948389
+    mEndSample: 948389
+  - mStartSample: 967289
+    mEndSample: 967289
+  - mStartSample: 986189
+    mEndSample: 986189
+  - mStartSample: 1005089
+    mEndSample: 1005089
+  - mStartSample: 1023989
+    mEndSample: 1023989
+  - mStartSample: 1042889
+    mEndSample: 1042889
+  - mStartSample: 1061789
+    mEndSample: 1061789
+  - mStartSample: 1080689
+    mEndSample: 1080689
+  - mStartSample: 1099589
+    mEndSample: 1099589
+  - mStartSample: 1118489
+    mEndSample: 1118489
+  - mStartSample: 1137389
+    mEndSample: 1137389
+  - mStartSample: 1156289
+    mEndSample: 1156289
+  - mStartSample: 1175189
+    mEndSample: 1175189
+  - mStartSample: 1194089
+    mEndSample: 1194089
+  - mStartSample: 1212989
+    mEndSample: 1212989
+  - mStartSample: 1231889
+    mEndSample: 1231889
+  - mStartSample: 1250789
+    mEndSample: 1250789
+  - mStartSample: 1269689
+    mEndSample: 1269689
+  - mStartSample: 1288589
+    mEndSample: 1288589
+  - mStartSample: 1307489
+    mEndSample: 1307489
+  - mStartSample: 1326389
+    mEndSample: 1326389
+  - mStartSample: 1345289
+    mEndSample: 1345289
+  - mStartSample: 1364189
+    mEndSample: 1364189
+  - mStartSample: 1383089
+    mEndSample: 1383089
+  - mStartSample: 1401989
+    mEndSample: 1401989
+  - mStartSample: 1420889
+    mEndSample: 1420889
+  - mStartSample: 1439789
+    mEndSample: 1439789
+  - mStartSample: 1458689
+    mEndSample: 1458689
+  - mStartSample: 1477589
+    mEndSample: 1477589
+  - mStartSample: 1496489
+    mEndSample: 1496489
+  - mStartSample: 1515389
+    mEndSample: 1515389
+  - mStartSample: 1534289
+    mEndSample: 1534289
+  - mStartSample: 1553189
+    mEndSample: 1553189
+  - mStartSample: 1572089
+    mEndSample: 1572089
+  - mStartSample: 1590989
+    mEndSample: 1590989
+  - mStartSample: 1609889
+    mEndSample: 1609889
+  - mStartSample: 1628789
+    mEndSample: 1628789
+  - mStartSample: 1647689
+    mEndSample: 1647689
+  - mStartSample: 1666589
+    mEndSample: 1666589
+  - mStartSample: 1685489
+    mEndSample: 1685489
+  - mStartSample: 1704389
+    mEndSample: 1704389
+  - mStartSample: 1723289
+    mEndSample: 1723289
+  - mStartSample: 1742189
+    mEndSample: 1742189
+  - mStartSample: 1761089
+    mEndSample: 1761089
+  - mStartSample: 1779989
+    mEndSample: 1779989
+  - mStartSample: 1798889
+    mEndSample: 1798889
+  - mStartSample: 1817789
+    mEndSample: 1817789
+  - mStartSample: 1836689
+    mEndSample: 1836689
+  - mStartSample: 1855589
+    mEndSample: 1855589
+  - mStartSample: 1874489
+    mEndSample: 1874489
+  - mStartSample: 1893389
+    mEndSample: 1893389
+  - mStartSample: 1912289
+    mEndSample: 1912289
+  - mStartSample: 1931189
+    mEndSample: 1931189
+  - mStartSample: 1950089
+    mEndSample: 1950089
+  - mStartSample: 1968989
+    mEndSample: 1968989
+  - mStartSample: 1987889
+    mEndSample: 1987889
+  - mStartSample: 2006789
+    mEndSample: 2006789
+  - mStartSample: 2025689
+    mEndSample: 2025689
+  - mStartSample: 2044589
+    mEndSample: 2044589
+  - mStartSample: 2063489
+    mEndSample: 2063489
+  - mStartSample: 2082389
+    mEndSample: 2082389
+  - mStartSample: 2101289
+    mEndSample: 2101289
+  - mStartSample: 2120189
+    mEndSample: 2120189
+  - mStartSample: 2139089
+    mEndSample: 2139089
+  - mStartSample: 2157989
+    mEndSample: 2157989
+  - mStartSample: 2176889
+    mEndSample: 2176889
+  - mStartSample: 2195789
+    mEndSample: 2195789
+  - mStartSample: 2214689
+    mEndSample: 2214689
+  - mStartSample: 2233589
+    mEndSample: 2233589
+  - mStartSample: 2252489
+    mEndSample: 2252489
+  - mStartSample: 2271389
+    mEndSample: 2271389
+  - mStartSample: 2290289
+    mEndSample: 2290289
+  - mStartSample: 2309189
+    mEndSample: 2309189
+  - mStartSample: 2328089
+    mEndSample: 2328089
+  - mStartSample: 2346989
+    mEndSample: 2346989
+  - mStartSample: 2365889
+    mEndSample: 2365889
+  - mStartSample: 2384789
+    mEndSample: 2384789
+  - mStartSample: 2403689
+    mEndSample: 2403689
+  - mStartSample: 2422589
+    mEndSample: 2422589
+  - mStartSample: 2441489
+    mEndSample: 2441489
+  - mStartSample: 2460389
+    mEndSample: 2460389
+  - mStartSample: 2479289
+    mEndSample: 2479289
+  - mStartSample: 2498189
+    mEndSample: 2498189
+  - mStartSample: 2517089
+    mEndSample: 2517089
+  - mStartSample: 2535989
+    mEndSample: 2535989
+  - mStartSample: 2554889
+    mEndSample: 2554889
+  - mStartSample: 2573789
+    mEndSample: 2573789
+  - mStartSample: 2592689
+    mEndSample: 2592689
+  - mStartSample: 2611589
+    mEndSample: 2611589
+  - mStartSample: 2630489
+    mEndSample: 2630489
+  - mStartSample: 2649389
+    mEndSample: 2649389
+  - mStartSample: 2668289
+    mEndSample: 2668289
+  - mStartSample: 2687189
+    mEndSample: 2687189
+  - mStartSample: 2706089
+    mEndSample: 2706089
+  - mStartSample: 2724989
+    mEndSample: 2724989
+  - mStartSample: 2743889
+    mEndSample: 2743889
+  - mStartSample: 2762789
+    mEndSample: 2762789
+  - mStartSample: 2781689
+    mEndSample: 2781689
+  - mStartSample: 2800589
+    mEndSample: 2800589
+  - mStartSample: 2819489
+    mEndSample: 2819489
+  - mStartSample: 2838389
+    mEndSample: 2838389
+  - mStartSample: 2857289
+    mEndSample: 2857289
+  - mStartSample: 2876189
+    mEndSample: 2876189
+  - mStartSample: 2895089
+    mEndSample: 2895089
+  - mStartSample: 2913989
+    mEndSample: 2913989
+  - mStartSample: 2932889
+    mEndSample: 2932889
+  - mStartSample: 2951789
+    mEndSample: 2951789
+  - mStartSample: 2970689
+    mEndSample: 2970689
+  - mStartSample: 2989589
+    mEndSample: 2989589
+  - mStartSample: 3008489
+    mEndSample: 3008489
+  - mStartSample: 3027389
+    mEndSample: 3027389
+  - mStartSample: 3046289
+    mEndSample: 3046289
+  - mStartSample: 3065189
+    mEndSample: 3065189
+  - mStartSample: 3084089
+    mEndSample: 3084089
+  - mStartSample: 3102989
+    mEndSample: 3102989
+  - mStartSample: 3121889
+    mEndSample: 3121889
+  - mStartSample: 3140789
+    mEndSample: 3140789
+  - mStartSample: 3159689
+    mEndSample: 3159689
+  - mStartSample: 3178589
+    mEndSample: 3178589
+  - mStartSample: 3197489
+    mEndSample: 3197489
+  - mStartSample: 3216389
+    mEndSample: 3216389
+  - mStartSample: 3235289
+    mEndSample: 3235289
+  - mStartSample: 3254189
+    mEndSample: 3254189
+  - mStartSample: 3273089
+    mEndSample: 3273089
+  - mStartSample: 3291989
+    mEndSample: 3291989
+  - mStartSample: 3310889
+    mEndSample: 3310889
+  - mStartSample: 3329789
+    mEndSample: 3329789
+  - mStartSample: 3348689
+    mEndSample: 3348689
+  - mStartSample: 3367589
+    mEndSample: 3367589
+  - mStartSample: 3386489
+    mEndSample: 3386489
+  - mStartSample: 3405389
+    mEndSample: 3405389
+  - mStartSample: 3424289
+    mEndSample: 3424289
+  - mStartSample: 3443189
+    mEndSample: 3443189
+  - mStartSample: 3462089
+    mEndSample: 3462089
+  - mStartSample: 3480989
+    mEndSample: 3480989
+  - mStartSample: 3499889
+    mEndSample: 3499889
+  - mStartSample: 3518789
+    mEndSample: 3518789
+  - mStartSample: 3537689
+    mEndSample: 3537689
+  - mStartSample: 3556589
+    mEndSample: 3556589
+  - mStartSample: 3575489
+    mEndSample: 3575489
+  - mStartSample: 3594389
+    mEndSample: 3594389
+  - mStartSample: 3613289
+    mEndSample: 3613289
+  - mStartSample: 3632189
+    mEndSample: 3632189
+  - mStartSample: 3651089
+    mEndSample: 3651089
+  - mStartSample: 3669989
+    mEndSample: 3669989
+  - mStartSample: 3688889
+    mEndSample: 3688889
+  - mStartSample: 3707789
+    mEndSample: 3707789
+  - mStartSample: 3726689
+    mEndSample: 3726689
+  - mStartSample: 3745589
+    mEndSample: 3745589
+  - mStartSample: 3764489
+    mEndSample: 3764489
+  - mStartSample: 3783389
+    mEndSample: 3783389
+  - mStartSample: 3802289
+    mEndSample: 3802289
+  - mStartSample: 3821189
+    mEndSample: 3821189
+  - mStartSample: 3840089
+    mEndSample: 3840089
+  - mStartSample: 3858989
+    mEndSample: 3858989
+  - mStartSample: 3877889
+    mEndSample: 3877889
+  - mStartSample: 3896789
+    mEndSample: 3896789
+  - mStartSample: 3915689
+    mEndSample: 3915689
+  - mStartSample: 3934589
+    mEndSample: 3934589
+  - mStartSample: 3953489
+    mEndSample: 3953489
+  - mStartSample: 3972389
+    mEndSample: 3972389
+  - mStartSample: 3991289
+    mEndSample: 3991289
+  - mStartSample: 4010189
+    mEndSample: 4010189
+  - mStartSample: 4029089
+    mEndSample: 4029089
+  - mStartSample: 4047989
+    mEndSample: 4047989
+  - mStartSample: 4066889
+    mEndSample: 4066889
+  - mStartSample: 4085789
+    mEndSample: 4085789
+  - mStartSample: 4104689
+    mEndSample: 4104689
+  - mStartSample: 4123589
+    mEndSample: 4123589
+  - mStartSample: 4142489
+    mEndSample: 4142489
+  - mStartSample: 4161389
+    mEndSample: 4161389
+  - mStartSample: 4180289
+    mEndSample: 4180289
+  - mStartSample: 4199189
+    mEndSample: 4199189
+  - mStartSample: 4218089
+    mEndSample: 4218089
+  - mStartSample: 4236989
+    mEndSample: 4236989
+  - mStartSample: 4255889
+    mEndSample: 4255889
+  - mStartSample: 4274789
+    mEndSample: 4274789
+  - mStartSample: 4293689
+    mEndSample: 4293689
+  - mStartSample: 4312589
+    mEndSample: 4312589
+  - mStartSample: 4331489
+    mEndSample: 4331489
+  - mStartSample: 4350389
+    mEndSample: 4350389
+  - mStartSample: 4369289
+    mEndSample: 4369289
+  - mStartSample: 4388189
+    mEndSample: 4388189
+  - mStartSample: 4407089
+    mEndSample: 4407089
+  - mStartSample: 4425989
+    mEndSample: 4425989
+  - mStartSample: 4444889
+    mEndSample: 4444889
+  - mStartSample: 4463789
+    mEndSample: 4463789
+  - mStartSample: 4482689
+    mEndSample: 4482689
+  - mStartSample: 4501589
+    mEndSample: 4501589
+  - mStartSample: 4520489
+    mEndSample: 4520489
+  - mStartSample: 4539389
+    mEndSample: 4539389
+  - mStartSample: 4558289
+    mEndSample: 4558289
+  - mStartSample: 4577189
+    mEndSample: 4577189
+  - mStartSample: 4596089
+    mEndSample: 4596089
+  - mStartSample: 4614989
+    mEndSample: 4614989
+  - mStartSample: 4633889
+    mEndSample: 4633889
+  - mStartSample: 4652789
+    mEndSample: 4652789
+  - mStartSample: 4671689
+    mEndSample: 4671689
+  - mStartSample: 4690589
+    mEndSample: 4690589
+  - mStartSample: 4709489
+    mEndSample: 4709489
+  - mStartSample: 4728389
+    mEndSample: 4728389
+  - mStartSample: 4747289
+    mEndSample: 4747289
+  - mStartSample: 4766189
+    mEndSample: 4766189
+  - mStartSample: 4785089
+    mEndSample: 4785089
+  - mStartSample: 4803989
+    mEndSample: 4803989
+  - mStartSample: 4822889
+    mEndSample: 4822889
+  - mStartSample: 4841789
+    mEndSample: 4841789
+  - mStartSample: 4860689
+    mEndSample: 4860689
+  - mStartSample: 4879589
+    mEndSample: 4879589
+  - mStartSample: 4898489
+    mEndSample: 4898489
+  - mStartSample: 4917389
+    mEndSample: 4917389
+  - mStartSample: 4936289
+    mEndSample: 4936289
+  - mStartSample: 4955189
+    mEndSample: 4955189
+  - mStartSample: 4974089
+    mEndSample: 4974089
+  - mStartSample: 4992989
+    mEndSample: 4992989
+  - mStartSample: 5011889
+    mEndSample: 5011889
+  - mStartSample: 5030789
+    mEndSample: 5030789
+  - mStartSample: 5049689
+    mEndSample: 5049689
+  - mStartSample: 5068589
+    mEndSample: 5068589
+  - mStartSample: 5087489
+    mEndSample: 5087489
+  - mStartSample: 5106389
+    mEndSample: 5106389
+  - mStartSample: 5125289
+    mEndSample: 5125289
+  - mStartSample: 5144189
+    mEndSample: 5144189
+  - mStartSample: 5163089
+    mEndSample: 5163089
+  - mStartSample: 5181989
+    mEndSample: 5181989
+  - mStartSample: 5200889
+    mEndSample: 5200889
+  - mStartSample: 5219789
+    mEndSample: 5219789
+  - mStartSample: 5238689
+    mEndSample: 5238689
+  - mStartSample: 5257589
+    mEndSample: 5257589
+  - mStartSample: 5276489
+    mEndSample: 5276489
+  - mStartSample: 5295389
+    mEndSample: 5295389
+  - mStartSample: 5314289
+    mEndSample: 5314289
+  - mStartSample: 5333189
+    mEndSample: 5333189
+  - mStartSample: 5352089
+    mEndSample: 5352089
+  - mStartSample: 5370989
+    mEndSample: 5370989
+  - mStartSample: 5389889
+    mEndSample: 5389889
+  - mStartSample: 5408789
+    mEndSample: 5408789
+  - mStartSample: 5427689
+    mEndSample: 5427689
+  - mStartSample: 5446589
+    mEndSample: 5446589
+  - mStartSample: 5465489
+    mEndSample: 5465489
+  - mStartSample: 5484389
+    mEndSample: 5484389
+  - mStartSample: 5503289
+    mEndSample: 5503289
+  - mStartSample: 5522189
+    mEndSample: 5522189
+  - mStartSample: 5541089
+    mEndSample: 5541089
+  - mStartSample: 5559989
+    mEndSample: 5559989
+  - mStartSample: 5578889
+    mEndSample: 5578889
+  - mStartSample: 5597789
+    mEndSample: 5597789
+  - mStartSample: 5616689
+    mEndSample: 5616689
+  - mStartSample: 5635589
+    mEndSample: 5635589
+  - mStartSample: 5654489
+    mEndSample: 5654489
+  - mStartSample: 5673389
+    mEndSample: 5673389
+  - mStartSample: 5692289
+    mEndSample: 5692289
+  - mStartSample: 5711189
+    mEndSample: 5711189
+  - mStartSample: 5730089
+    mEndSample: 5730089
+  - mStartSample: 5748989
+    mEndSample: 5748989
+  - mStartSample: 5767889
+    mEndSample: 5767889
+  _SerializedPayloadTypes: []
+  _AssetPayloads: []
+  _AssetPayloadIdxs: 
+  _ColorPayloads: []
+  _ColorPayloadIdxs: 
+  _CurvePayloads: []
+  _CurvePayloadIdxs: 
+  _FloatPayloads: []
+  _FloatPayloadIdxs: 
+  _GradientPayloads: []
+  _GradientPayloadIdxs: 
+  _IntPayloads: []
+  _IntPayloadIdxs: 
+  _SpectrumPayloads: []
+  _SpectrumPayloadIdxs: 
+  _TextPayloads: []
+  _TextPayloadIdxs: 

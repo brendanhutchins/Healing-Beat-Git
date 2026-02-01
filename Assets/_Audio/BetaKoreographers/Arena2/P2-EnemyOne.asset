@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1223223985, guid: aa81bbec85a3f423193272a7c6154986, type: 3}
+  m_Name: P2-EnemyOne
+  m_EditorClassIdentifier: 
+  mEventID: P2-EnemyOne
+  mEventList:
+  - mStartSample: 75600
+    mEndSample: 75600
+  - mStartSample: 151200
+    mEndSample: 151200
+  - mStartSample: 226800
+    mEndSample: 226800
+  - mStartSample: 264600
+    mEndSample: 264600
+  - mStartSample: 396900
+    mEndSample: 396900
+  - mStartSample: 472500
+    mEndSample: 472500
+  - mStartSample: 529200
+    mEndSample: 529200
+  - mStartSample: 595350
+    mEndSample: 595350
+  - mStartSample: 699300
+    mEndSample: 699300
+  - mStartSample: 774900
+    mEndSample: 774900
+  - mStartSample: 850500
+    mEndSample: 850500
+  - mStartSample: 916650
+    mEndSample: 916650
+  - mStartSample: 935550
+    mEndSample: 935550
+  - mStartSample: 1058400
+    mEndSample: 1058400
+  - mStartSample: 1360800
+    mEndSample: 1360800
+  _SerializedPayloadTypes:
+  - SonicBloom.Koreo.TextPayload
+  _AssetPayloads: []
+  _AssetPayloadIdxs: 
+  _ColorPayloads: []
+  _ColorPayloadIdxs: 
+  _CurvePayloads: []
+  _CurvePayloadIdxs: 
+  _FloatPayloads: []
+  _FloatPayloadIdxs: 
+  _GradientPayloads: []
+  _GradientPayloadIdxs: 
+  _IntPayloads: []
+  _IntPayloadIdxs: 
+  _SpectrumPayloads: []
+  _SpectrumPayloadIdxs: 
+  _TextPayloads:
+  - mTextVal: End
+  _TextPayloadIdxs: 0e000000

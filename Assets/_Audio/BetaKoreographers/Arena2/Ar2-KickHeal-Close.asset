@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1223223985, guid: aa81bbec85a3f423193272a7c6154986, type: 3}
+  m_Name: Ar2-KickHeal-Close
+  m_EditorClassIdentifier: 
+  mEventID: Ar2-KickHeal-Close
+  mEventList:
+  - mStartSample: 4725
+    mEndSample: 4725
+  - mStartSample: 23625
+    mEndSample: 23625
+  - mStartSample: 42525
+    mEndSample: 42525
+  - mStartSample: 61425
+    mEndSample: 61425
+  - mStartSample: 80325
+    mEndSample: 80325
+  - mStartSample: 99225
+    mEndSample: 99225
+  - mStartSample: 118125
+    mEndSample: 118125
+  - mStartSample: 137025
+    mEndSample: 137025
+  - mStartSample: 155925
+    mEndSample: 155925
+  - mStartSample: 174825
+    mEndSample: 174825
+  - mStartSample: 193725
+    mEndSample: 193725
+  - mStartSample: 212625
+    mEndSample: 212625
+  - mStartSample: 231525
+    mEndSample: 231525
+  - mStartSample: 250425
+    mEndSample: 250425
+  - mStartSample: 269325
+    mEndSample: 269325
+  - mStartSample: 288225
+    mEndSample: 288225
+  - mStartSample: 307125
+    mEndSample: 307125
+  - mStartSample: 326025
+    mEndSample: 326025
+  - mStartSample: 344925
+    mEndSample: 344925
+  - mStartSample: 363825
+    mEndSample: 363825
+  - mStartSample: 382725
+    mEndSample: 382725
+  - mStartSample: 401625
+    mEndSample: 401625
+  - mStartSample: 420525
+    mEndSample: 420525
+  - mStartSample: 439425
+    mEndSample: 439425
+  - mStartSample: 458325
+    mEndSample: 458325
+  - mStartSample: 477225
+    mEndSample: 477225
+  - mStartSample: 496125
+    mEndSample: 496125
+  - mStartSample: 515025
+    mEndSample: 515025
+  - mStartSample: 533925
+    mEndSample: 533925
+  - mStartSample: 552825
+    mEndSample: 552825
+  - mStartSample: 571725
+    mEndSample: 571725
+  - mStartSample: 590625
+    mEndSample: 590625
+  _SerializedPayloadTypes: []
+  _AssetPayloads: []
+  _AssetPayloadIdxs: 
+  _ColorPayloads: []
+  _ColorPayloadIdxs: 
+  _CurvePayloads: []
+  _CurvePayloadIdxs: 
+  _FloatPayloads: []
+  _FloatPayloadIdxs: 
+  _GradientPayloads: []
+  _GradientPayloadIdxs: 
+  _IntPayloads: []
+  _IntPayloadIdxs: 
+  _SpectrumPayloads: []
+  _SpectrumPayloadIdxs: 
+  _TextPayloads: []
+  _TextPayloadIdxs: 

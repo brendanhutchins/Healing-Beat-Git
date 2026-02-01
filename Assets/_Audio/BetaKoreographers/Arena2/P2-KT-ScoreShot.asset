@@ -1,0 +1,283 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1223223985, guid: aa81bbec85a3f423193272a7c6154986, type: 3}
+  m_Name: P2-KT-ScoreShot
+  m_EditorClassIdentifier: 
+  mEventID: P2-KT-ScoreShot
+  mEventList:
+  - mStartSample: 0
+    mEndSample: 5142
+  - mStartSample: 5142
+    mEndSample: 7713
+  - mStartSample: 7714
+    mEndSample: 12857
+  - mStartSample: 12857
+    mEndSample: 15428
+  - mStartSample: 56571
+    mEndSample: 59142
+  - mStartSample: 59142
+    mEndSample: 61714
+  - mStartSample: 61714
+    mEndSample: 66857
+  - mStartSample: 66857
+    mEndSample: 69428
+  - mStartSample: 69428
+    mEndSample: 74571
+  - mStartSample: 74571
+    mEndSample: 77142
+  - mStartSample: 97714
+    mEndSample: 100285
+  - mStartSample: 100285
+    mEndSample: 102857
+  - mStartSample: 102857
+    mEndSample: 108000
+  - mStartSample: 108000
+    mEndSample: 110571
+  - mStartSample: 110571
+    mEndSample: 115714
+  - mStartSample: 115714
+    mEndSample: 118285
+  - mStartSample: 159428
+    mEndSample: 161999
+  - mStartSample: 161999
+    mEndSample: 164571
+  - mStartSample: 164571
+    mEndSample: 169714
+  - mStartSample: 169714
+    mEndSample: 172285
+  - mStartSample: 172285
+    mEndSample: 177428
+  - mStartSample: 177428
+    mEndSample: 179999
+  - mStartSample: 200571
+    mEndSample: 203142
+  - mStartSample: 203142
+    mEndSample: 205714
+  - mStartSample: 205714
+    mEndSample: 210857
+  - mStartSample: 210857
+    mEndSample: 213428
+  - mStartSample: 213428
+    mEndSample: 218571
+  - mStartSample: 218571
+    mEndSample: 221142
+  - mStartSample: 241714
+    mEndSample: 244285
+  - mStartSample: 244285
+    mEndSample: 246857
+  - mStartSample: 246857
+    mEndSample: 252000
+  - mStartSample: 252000
+    mEndSample: 254571
+  - mStartSample: 254571
+    mEndSample: 259714
+  - mStartSample: 259714
+    mEndSample: 262285
+  - mStartSample: 282857
+    mEndSample: 285428
+  - mStartSample: 285428
+    mEndSample: 288000
+  - mStartSample: 288000
+    mEndSample: 293143
+  - mStartSample: 293143
+    mEndSample: 295714
+  - mStartSample: 295714
+    mEndSample: 300857
+  - mStartSample: 300857
+    mEndSample: 303428
+  - mStartSample: 323999
+    mEndSample: 326570
+  - mStartSample: 326570
+    mEndSample: 329142
+  - mStartSample: 329142
+    mEndSample: 334285
+  - mStartSample: 334285
+    mEndSample: 336856
+  - mStartSample: 336856
+    mEndSample: 341999
+  - mStartSample: 341999
+    mEndSample: 344570
+  - mStartSample: 385714
+    mEndSample: 388285
+  - mStartSample: 388285
+    mEndSample: 390857
+  - mStartSample: 390857
+    mEndSample: 396000
+  - mStartSample: 396000
+    mEndSample: 398571
+  - mStartSample: 398571
+    mEndSample: 403714
+  - mStartSample: 403714
+    mEndSample: 406285
+  - mStartSample: 426857
+    mEndSample: 429428
+  - mStartSample: 429428
+    mEndSample: 432000
+  - mStartSample: 432000
+    mEndSample: 437143
+  - mStartSample: 437143
+    mEndSample: 439714
+  - mStartSample: 439714
+    mEndSample: 444857
+  - mStartSample: 444857
+    mEndSample: 447428
+  - mStartSample: 488571
+    mEndSample: 491142
+  - mStartSample: 491142
+    mEndSample: 493714
+  - mStartSample: 493714
+    mEndSample: 498857
+  - mStartSample: 498857
+    mEndSample: 501428
+  - mStartSample: 501428
+    mEndSample: 506571
+  - mStartSample: 506571
+    mEndSample: 509142
+  - mStartSample: 529714
+    mEndSample: 532285
+  - mStartSample: 532285
+    mEndSample: 534857
+  - mStartSample: 534857
+    mEndSample: 540000
+  - mStartSample: 540000
+    mEndSample: 542571
+  - mStartSample: 542571
+    mEndSample: 547714
+  - mStartSample: 547714
+    mEndSample: 550285
+  - mStartSample: 570857
+    mEndSample: 573428
+  - mStartSample: 573428
+    mEndSample: 576000
+  - mStartSample: 576000
+    mEndSample: 581143
+  - mStartSample: 581143
+    mEndSample: 583714
+  - mStartSample: 583714
+    mEndSample: 588857
+  - mStartSample: 588857
+    mEndSample: 591428
+  - mStartSample: 611999
+    mEndSample: 614570
+  - mStartSample: 614570
+    mEndSample: 617142
+  - mStartSample: 617142
+    mEndSample: 622285
+  - mStartSample: 622285
+    mEndSample: 624856
+  - mStartSample: 624856
+    mEndSample: 629999
+  - mStartSample: 629999
+    mEndSample: 632570
+  - mStartSample: 653142
+    mEndSample: 655713
+  _SerializedPayloadTypes:
+  - SonicBloom.Koreo.IntPayload
+  _AssetPayloads: []
+  _AssetPayloadIdxs: 
+  _ColorPayloads: []
+  _ColorPayloadIdxs: 
+  _CurvePayloads: []
+  _CurvePayloadIdxs: 
+  _FloatPayloads: []
+  _FloatPayloadIdxs: 
+  _GradientPayloads: []
+  _GradientPayloadIdxs: 
+  _IntPayloads:
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  - mIntVal: 125
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  - mIntVal: 125
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  - mIntVal: 125
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  - mIntVal: 125
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  - mIntVal: 125
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  - mIntVal: 125
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  - mIntVal: 125
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  - mIntVal: 125
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  - mIntVal: 125
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  - mIntVal: 125
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  - mIntVal: 125
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  - mIntVal: 125
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  - mIntVal: 125
+  - mIntVal: 200
+  - mIntVal: 150
+  - mIntVal: 125
+  - mIntVal: 100
+  - mIntVal: 100
+  _IntPayloadIdxs: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f000000100000001100000012000000130000001400000015000000160000001700000018000000190000001a0000001b0000001c0000001d0000001e0000001f000000200000002100000022000000230000002400000025000000260000002700000028000000290000002a0000002b0000002c0000002d0000002e0000002f000000300000003100000032000000330000003400000035000000360000003700000038000000390000003a0000003b0000003c0000003d0000003e0000003f000000400000004100000042000000430000004400000045000000460000004700000048000000490000004a0000004b0000004c0000004d0000004e0000004f000000500000005100000052000000
+  _SpectrumPayloads: []
+  _SpectrumPayloadIdxs: 
+  _TextPayloads: []
+  _TextPayloadIdxs: 

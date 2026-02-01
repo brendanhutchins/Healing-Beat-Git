@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -2076007791, guid: aa81bbec85a3f423193272a7c6154986, type: 3}
+  m_Name: ChrisBeat
+  m_EditorClassIdentifier: 
+  mSourceClip: {fileID: 8300000, guid: 8a609c0be5b834ee8b3c79fccc36a8bd, type: 3}
+  mAudioFilePath: 
+  mSampleRate: 44100
+  mIgnoreLatencyOffset: 0
+  mTempoSections:
+  - sectionName: New Section
+    startSample: 0
+    samplesPerBeat: 18900
+    beatsPerMeasure: 4
+    bStartNewMeasure: 1
+  - sectionName: New Section
+    startSample: 41189
+    samplesPerBeat: 18900
+    beatsPerMeasure: 4
+    bStartNewMeasure: 1
+  mTracks:
+  - {fileID: 11400000, guid: a332344fb7a004adebd6e702ea104353, type: 2}
+  - {fileID: 11400000, guid: adce1da30c7f8435da7e488a0def9210, type: 2}
+  - {fileID: 11400000, guid: 6f52a1521c92340de9f380c086ccf9ec, type: 2}
+  - {fileID: 11400000, guid: f6e35efc59dff924dbe3e04758db6f32, type: 2}

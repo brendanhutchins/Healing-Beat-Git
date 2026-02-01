@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1223223985, guid: aa81bbec85a3f423193272a7c6154986, type: 3}
+  m_Name: Ar2-JumpStartTrack
+  m_EditorClassIdentifier: 
+  mEventID: Ar2-JumpStartTrack
+  mEventList:
+  - mStartSample: 529200
+    mEndSample: 609525
+  - mStartSample: 680400
+    mEndSample: 756000
+  - mStartSample: 831600
+    mEndSample: 911925
+  - mStartSample: 982800
+    mEndSample: 1058400
+  - mStartSample: 1134000
+    mEndSample: 1214325
+  - mStartSample: 1285200
+    mEndSample: 1360800
+  - mStartSample: 1436400
+    mEndSample: 1512000
+  - mStartSample: 1587600
+    mEndSample: 1667925
+  - mStartSample: 1738800
+    mEndSample: 1814400
+  - mStartSample: 1890000
+    mEndSample: 1965600
+  - mStartSample: 2041200
+    mEndSample: 2116800
+  - mStartSample: 2192400
+    mEndSample: 2272725
+  - mStartSample: 2343600
+    mEndSample: 2419200
+  - mStartSample: 2494800
+    mEndSample: 2570400
+  - mStartSample: 2646000
+    mEndSample: 2721600
+  - mStartSample: 2797200
+    mEndSample: 2877525
+  - mStartSample: 2948400
+    mEndSample: 3024000
+  - mStartSample: 3099600
+    mEndSample: 3175200
+  - mStartSample: 3250800
+    mEndSample: 3326400
+  - mStartSample: 3402000
+    mEndSample: 3482325
+  - mStartSample: 3553200
+    mEndSample: 3628800
+  - mStartSample: 3704400
+    mEndSample: 3780000
+  - mStartSample: 3855600
+    mEndSample: 3931200
+  - mStartSample: 4006800
+    mEndSample: 4087125
+  - mStartSample: 4158000
+    mEndSample: 4233600
+  - mStartSample: 4309200
+    mEndSample: 4384800
+  - mStartSample: 4460400
+    mEndSample: 4536000
+  - mStartSample: 4611600
+    mEndSample: 4691925
+  - mStartSample: 4762800
+    mEndSample: 4838400
+  - mStartSample: 4914000
+    mEndSample: 4989600
+  - mStartSample: 5065200
+    mEndSample: 5140800
+  - mStartSample: 5216400
+    mEndSample: 5296725
+  _SerializedPayloadTypes: []
+  _AssetPayloads: []
+  _AssetPayloadIdxs: 
+  _ColorPayloads: []
+  _ColorPayloadIdxs: 
+  _CurvePayloads: []
+  _CurvePayloadIdxs: 
+  _FloatPayloads: []
+  _FloatPayloadIdxs: 
+  _GradientPayloads: []
+  _GradientPayloadIdxs: 
+  _IntPayloads: []
+  _IntPayloadIdxs: 
+  _SpectrumPayloads: []
+  _SpectrumPayloadIdxs: 
+  _TextPayloads: []
+  _TextPayloadIdxs: 
